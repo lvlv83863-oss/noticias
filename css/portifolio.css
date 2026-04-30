@@ -1,0 +1,62 @@
+* {
+    margin: 1;
+    padding: 1;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #bbcfd2;
+    --secondary-color: #11141c;
+    --tertiary-color: #547d92;
+    --quartiary-color:#546a84;
+    --quintary-color:#1d2b3d;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+}
+body header h1 {
+    text-align: center;
+    background-color: var(--tertiary-color);
+}
+
+body header img{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    display: block;
+    margin: auto;
+    border: solid 5px var(--quartiary-color);
+}
+body hr {
+    background-color: var(--secondary-color);
+    height: 2px;
+    border: none;
+}
+
+body nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10%;
+}
+
+
+body nav ul a{
+    text-decoration: none;
+}
+
+body nav ul a:hover{
+    color: var(--quintary-color);
+    cursor: pointer;
+}
+
+.informacao h2,
+.habilidade h2,
+.hobbies h2,
+.experiencia h2,
+.projetos h2 {
+    text-align: center;
+}
