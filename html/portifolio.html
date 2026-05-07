@@ -5,12 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="shortcut icon" href="../ico/usuario.png">
     <link rel="stylesheet" href="../css/portifolio.css">
+    <script src="/js/portiforio.js"></script>
     <title>Portifólio</title>
 </head>
-<body>
+
+<body class="escuro">
     <header>
+        <button class="botao-tema" onclick="alterar_tema()">Tema</button>
         <h1>Portifólio</h1>
-        <img src="../pinguim - Copia.jpg" alt="Suzie">
+        <img src="../pinguim - Copia.jpg" alt="pinguim" class="firstimg">
     </header>
     <nav>
         <ul>
@@ -20,7 +23,6 @@
             <li><a href="#experiencia">Experiência</a></li>
             <li><a href="#projetos">Projetos</a></li>
         </ul>
-        <hr>
     </nav>
     <main>
         <section class="informacao" id="informacao">
@@ -48,7 +50,7 @@
         </section>
         <hr>
 
-        <section class="hobbies" id="hobbies"></section>
+        <section class="hobbies" id="hobbies">
         <h2>Hobbies</h2>
         <ul>
             <li>Assistir Anime/Filmes/Séries</li>
@@ -56,17 +58,20 @@
             <li>Desenhar</li>
             <li>Estudar</li>
         </ul>
+        </section>
         <hr>
 
-        <section class="experiencia" id="experiencia"></section>
+        <section class="experiencia" id="experiencia">
         <h2>Experiência</h2>
             <ul>
                 <li>Desenvolvimento de Programa Desktop com Python e PySide6.</li>
                 <li>Desenvolvimento Mobilie com PowerApp.</li>
             </ul>
+        </section>
         <hr>
-        <section class="projetos" id="projetos"></section>
+        <section class="projetos" id="projetos">
         <h2>Projetos</h2>
+        </section>
         <hr>
     </main>
     <footer>
